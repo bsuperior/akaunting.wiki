@@ -1,0 +1,1 @@
+Previous Issues are discussed in https://github.com/bsup1/hesabdari/issues
